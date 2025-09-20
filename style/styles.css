@@ -1,0 +1,25 @@
+header{
+    background-color: rgb(164, 224, 224);
+    border-radius: 10px;
+}
+img{height: 100%;
+    width: 100%;
+    border-radius: 28px;
+
+}
+.row{
+    display: flex;
+    gap: 5px;
+    margin-bottom: 5px;
+}
+.row div{
+    flex: 1;
+}
+.first-college{
+    height: 50%;
+}
+.second-college{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 5px;
+}
